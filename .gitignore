@@ -1,0 +1,10 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Database (Optional: remove if you want to bundle it)
+# backend/data/mu3jamak.db
+
+# OS
+.DS_Store
+Thumbs.db
