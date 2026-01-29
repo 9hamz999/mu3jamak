@@ -1,4 +1,8 @@
 # Mu3jamak (معجمك) - Arabic Morphological Analyzer & Dictionary Search
+
+https://mu3jamak.com/
+
+
 > **A High-Performance, Logic-Dense Engine for Arabic Linguistics**
 
 Mu3jamak is an advanced Arabic morphological analyzer that deconstructs complex Arabic words into their original roots and weights. It combines deep linguistic rule-based logic with a massive lexical database to provide highly accurate results in milliseconds.
@@ -103,3 +107,4 @@ One of the unique features realized in this project is the **"Processing Steps" 
 
 ---
 *Created with ❤️ for Arabic Linguistics.*
+
